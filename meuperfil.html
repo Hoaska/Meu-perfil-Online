@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!--comentario-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hoaska.css">
+    <style>
+        /* Estilo da galeria */
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px 20px;
+            background-color: #f4f4f4;
+        }
+
+        .card {
+            width: 250px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(146, 146, 146, 0.1);
+            background-color: white;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card p {
+            padding: 10px;
+            text-align: center;
+            font-size: 1rem;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <header>Meu site Pessoal</header>
+
+    <nav>
+        <ul>
+            <li><a href="#estudo">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+        </ul>
+    </nav>
+
+    <section id="sobre" class="section-sobre">
+        <h1>Sobre</h1>
+        <div class="sobre-biografia">
+            <img src="img/WhatsApp Image 2025-09-15 at 11.36.20.jpeg" alt="foto do Hoaska">
+            <h2>Gabriel Hoaska</h2>
+            <p>Olá, meu nome é Gabriel Hoaska Lima de Queiroz, tenho 17 anos, estudo no SESI/SENAI, já participei de competições de foguete da MOBFOG. Gosto muito de caminhar, escutar música, jogar videogame e ler.
+            Minhas comidas favoritas são pizza, açaí e estrogonoff.
+            </p>
+        </div>
+
+        <h2>Jogos frequentes:</h2>
+        <ul>
+            <li><a href="https://www.roblox.com">Roblox</a></li>
+            <li><a href="https://store.supercell.com/pt/brawlstars">Brawl Stars</a></li>
+            <li><a href="https://www.minecraft.net/pt-br">Minicraft</a></li>
+        </ul>
+
+        <h2>Links frequentes:</h2>
+        <ul>
+            <li><a href="https://www.netflix.com">Netflix</a></li>
+            <li><a href="https://www.youtube.com">YouTube</a></li>
+            <li><a href="https://www.Instagram.com">Instagram</a></li>
+        </ul>
+    </section>
+
+    <!--Nova seção: Galeria-->
+    <section class="galeria" id="galeria">
+        <div class="card">
+            <img src="img/WhatsApp Image 2025-06-25 at 09.24.09.jpeg" alt="Imagem 1">
+            <p>Gosto de tocar guitarra</p>
+        </div>
+        <div class="card">
+            <img src="img/A14rVS5KbuL._UF1000,1000_QL80_.jpg" alt="Imagem 2">
+            <p>Meu 'livro' favorito ('Samurai Champloo')</p>
+        </div>
+        <div class="card">
+            <img src="img/Gama-4.jpg" alt="Imagem 3">
+            <p>Gosto de treinar</p>
+        </div>
+        <div class="card">
+            <img src="img/81UWvwzMFdL._SL1500_.jpg" alt="Imagem 4">
+            <p>Gosto de jogar no console</p>
+        </div>
+        <div class="card">
+            <img src="img/175026782456c90a9c725d1cfe40d9d2269970ace3.jpg" alt="Imagem 5">
+            <p>Melhor time do mundo</p>
+        </div>
+        <div class="card">
+            <img src="img/NoMoreTears.jpg" alt="Imagem 5">
+            <p>Artista favorito (Ozzy)</p>
+        </div>
+    </section>
+
+    <!--separando sessões-->
+    <section id="contato">
+        <h1>Contato</h1>
+        <form>
+            <label>Email:</label>
+            <input type="email" class="from-contato" placeholder="exemplo@email.com" required>
+            <label>Nome Completo:</label>
+            <input type="text" class="from-contato" placeholder="Seu nome completo" required>
+            <textarea class="from-contato" rows="2" placeholder="Sua mensagem"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        
+        <p>Você pode me encontrar Online:</p>
+        <ul>
+            <li><a href="https://www.instagram.com/cursed.hsk/">Instagram</a></li>
+            <li><a href="https://github.com/Hoaska">GitHub</a></li>
+            <li><a href="https://w.app/txz32a">WhatsApp</a></li>
+        </ul>
+    </section>
+
+    <section id="estudo">
+        <h1>O que aprendi</h1>
+        <p>Hoje aprendi a fazer um site simples com <span style="color: #ffffff;">HTML e CSS</span>, 
+            utilizando tags como <span style="color: #ffffff;">header, nav, section, footer e form</span>. 
+            Também aprendi a estilizar o site com <span style="color: #ffffff;">CSS</span>, criando uma estrutura básica de layout e design.
+        </p>
+    </section>
+</body>
+</html>
